@@ -1,0 +1,37 @@
+BRASIL FILMES — CÓDIGO COMPLETO DO SITE
+
+Estrutura:
+index.html — estrutura principal da página
+css/style.css — estilos e responsividade
+js/script.js — conteúdo das seções e todas as interações
+assets/images/ — imagens usadas no site
+
+COMO ABRIR
+Extraia o ZIP e abra index.html em um navegador. Mantenha a estrutura de pastas.
+As fontes são carregadas do Google Fonts e precisam de conexão com a internet.
+Os links de orçamento abrem o WhatsApp e também precisam de conexão.
+
+COMO EDITAR
+O número do WhatsApp está na constante WHATSAPP_NUMBER no início de js/script.js.
+Há também links diretos de telefone e WhatsApp em index.html e js/script.js.
+Parte das seções é criada em JavaScript; edite js/script.js para alterar esse conteúdo.
+As cores e estilos estão em css/style.css.
+O projeto utiliza HTML, CSS e JavaScript puro, sem frameworks e sem etapa de compilação.
+Para hospedar, envie o conteúdo desta pasta a uma hospedagem de sites estáticos.
+
+FUNCIONAMENTO
+O formulário prepara uma mensagem para o visitante revisar e enviar pelo WhatsApp.
+Não há banco de dados de pedidos nem cálculo automático de preços.
+O simulador altera a tonalidade dos vidros na foto de referência fixa.
+Marca, modelo, ano e cor personalizam o pedido; não alteram a foto do veículo.
+
+CONTEÚDO A PERSONALIZAR
+Substitua a marca tipográfica pela logo oficial, se desejado.
+Atualize endereço, horários, e-mail, redes sociais, produtos e condições de garantia.
+Depoimentos e imagens de portfólio são demonstrativos e estão identificados no site.
+As imagens de terceiros não são trabalhos da Brasil Filmes. Os créditos e links
+de origem estão na opção Imagens do rodapé. Os arquivos não incluem uma licença
+de uso dessas fotos; confirme as permissões ou substitua por fotos próprias.
+
+Site publicado:
+https://brasil-filmes-insulfilm.marcothulio120799.chatgpt.site

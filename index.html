@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Brasil Filmes | Películas automotivas e arquitetônicas</title>
+    <meta name="description"
+        content="Películas para carros, residências, prédios e segurança. Simule a tonalidade e solicite seu orçamento à Brasil Filmes pelo WhatsApp.">
+    <meta property="og:title" content="Brasil Filmes — Insul-Filme Profissional">
+    <meta property="og:description" content="Proteção que você sente. Qualidade que você vê.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/simulator.js"></script>
+    <script defer src="js/script.js"></script>
+</head>
+
+<body> 
+
+    <a class="skip" href="#servicos">Pular para conteúdo</a>
+
+    <header>
+        <a class="brand" href="#inicio">
+            <img src='./assets/images/logo.svg' alt="logo" class="brand-image"/>
+        </a>
+        
+        <button id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"> 
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#peliculas">Películas</a>
+            <a href="#simulador">Simulador</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <a class="button small quote-link" href="#orcamento">Solicitar orçamento ↗</a>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-image"></div>
+            <div class="hero-content">
+                <p class="eyebrow">TECNOLOGIA EM PELÍCULAS • BRASIL FILMES</p>
+                <h1>Proteção que<br>você sente.<br><em>Qualidade<br>que você vê.</em></h1>
+                <p>Tecnologia em películas para proteger seu carro, sua casa e seu patrimônio com mais conforto,
+                    segurança e estilo.</p>
+                <div class="actions">
+                    <a class="button quote-link" href="#orcamento">
+                        Solicitar orçamento ↗
+                    </a>
+                    
+                    <a class="button outline" href="#simulador">
+                        Simular no meu carro
+                    </a>
+                </div>
+
+                <div class="hero-note"><span>01 /</span> PROTEÇÃO EM CADA DETALHE</div>
+            </div>
+
+            <div class="hero-caption">
+                AUTOMOTIVO & ARQUITETÔNICO<span>Conforto por dentro. Presença por fora.</span>
+            </div>
+        </section>
+
+        <section class="benefits wrap">
+            <p class="eyebrow">MAIS BEM-ESTAR, TODOS OS DIAS</p>
+            <h2>Proteção que vai além do vidro.</h2>
+            <div class="benefit-grid" id="benefits"></div>
+        </section>
+        <section class="section muted" id="servicos">
+            <div class="wrap">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">SOLUÇÕES PARA CADA ESPAÇO</p>
+                        <h2>Seu mundo.<br>Mais protegido.</h2>
+                    </div>
+                    <p>Do seu próximo trajeto ao lugar onde você vive.<br>Encontre a solução para o que importa.</p>
+                </div>
+                <div id="services" class="service-grid"></div>
+            </div>
+        </section>
+        <div id="remaining"></div>
+    </main>
+    <footer id="footer"></footer><a class="whatsapp"
+        href="https://wa.me/5531987488393?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank"
+        rel="noopener" aria-label="Falar no WhatsApp"><img src="../assets/images/whatsapp.png" style="width: 10px; height: 10px; align-items:center; justify-content:center;" alt="WhatsApp" /> <span>Vamos conversar?</span></a>
+    <dialog id="lightbox"><button class="close" aria-label="Fechar">×</button>
+        <div id="dialog-content"></div>
+    </dialog>
+</body>
+
+</html>
